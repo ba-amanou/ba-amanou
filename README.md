@@ -1,4 +1,4 @@
-### Hi I'm Baptiste, Full Stack Developer (Angular / Java Spring Boot)
+## Hi, I'm Baptiste, Full Stack Developer (Angular / Java Spring Boot)
 Focused on clean architecture & code quality: Hexagonal Architecture, DDD, TDD.
 Currently leveling up with an up-to-date stack and a strong emphasis on testable, framework-independent design. 
 
